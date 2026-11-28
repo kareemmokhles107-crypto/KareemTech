@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050817">
+<title>KAREEM TECH | ابتكر • طوّر • انطلق</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+:root{--bg:#050713;--panel:#0b1530;--cyan:#36e8ff;--blue:#477cff;--violet:#a76bff;--green:#00f5a0;--text:#f4f7ff;--muted:#a4b0c9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0,#10275a 0,transparent 48%),var(--bg);color:var(--text);font-family:Cairo,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(#1b5d9b22 1px,transparent 1px),linear-gradient(90deg,#1b5d9b22 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 85%);z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}.top{position:sticky;top:0;z-index:20;background:#050817d9;backdrop-filter:blur(18px);border-bottom:1px solid #00dfff38}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.5px}.logo{width:48px;height:48px;display:grid;place-items:center;border:2px solid var(--cyan);border-radius:14px;color:white;font-size:27px;text-shadow:0 0 14px var(--cyan);box-shadow:0 0 12px var(--cyan),inset 0 0 15px #087bff88;transform:rotate(-4deg)}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px}.links{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:800}.links a:hover{color:var(--cyan);text-shadow:0 0 12px var(--cyan)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:30px;background:linear-gradient(100deg,var(--blue),var(--cyan));color:#031022;font-weight:900;box-shadow:0 0 20px #00dfff70;transition:.25s;border:0;cursor:pointer}.btn:hover{transform:translateY(-4px);box-shadow:0 0 32px #00eaffaa}.btn.alt{background:transparent;color:white;border:1px solid var(--violet);box-shadow:0 0 18px #a855f755}
+.hero{min-height:610px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding:70px 0 45px;position:relative}.eyebrow{display:inline-block;color:var(--cyan);border:1px solid #00eaff66;background:#00eaff10;padding:7px 16px;border-radius:30px;font-size:13px;font-weight:800;box-shadow:0 0 18px #00eaff25}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.12;margin:20px 0 12px;font-weight:900}.grad{background:linear-gradient(90deg,#fff,var(--cyan),#8b7bff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px #00cfff33}.hero p{font-size:17px;color:var(--muted);max-width:600px;line-height:2}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:26px}.visual{height:390px;display:grid;place-items:center;position:relative}.core{width:245px;height:245px;border-radius:50%;display:grid;place-items:center;font-size:115px;font-weight:900;color:#eafcff;border:2px solid var(--cyan);background:radial-gradient(circle,#174b91 0,#07132d 58%,#030817 70%);box-shadow:0 0 25px var(--cyan),0 0 85px #176bff88,inset 0 0 45px #00dfff55;animation:float 4s ease-in-out infinite}.orbit{position:absolute;width:360px;height:125px;border:2px solid #00eaffaa;border-radius:50%;transform:rotate(-22deg);box-shadow:0 0 20px var(--cyan);animation:spin 13s linear infinite}.orbit.two{width:390px;height:150px;border-color:#a855f7aa;transform:rotate(38deg);animation-direction:reverse}.spark{position:absolute;width:9px;height:9px;border-radius:50%;background:white;box-shadow:0 0 18px 6px var(--cyan);animation:pulse 2s infinite}.s1{top:20%;left:18%}.s2{bottom:18%;right:14%;animation-delay:.7s}.s3{top:12%;right:20%;animation-delay:1.2s}
+@keyframes float{50%{transform:translateY(-14px) rotate(3deg)}}@keyframes spin{to{transform:rotate(338deg)}}@keyframes pulse{50%{opacity:.25;transform:scale(.5)}}
+.section{padding:65px 0}.heading{text-align:center;margin-bottom:32px}.heading span{color:var(--cyan);font-size:13px;font-weight:900}.heading h2{font-size:clamp(28px,4vw,42px);margin:5px 0}.heading p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{position:relative;padding:25px;border-radius:20px;background:linear-gradient(145deg,#101f42dd,#091126ee);border:1px solid #168dff66;box-shadow:0 12px 35px #0007,inset 0 0 24px #087bff12;overflow:hidden;transition:.3s}.card:before{content:"";position:absolute;inset:-2px;background:linear-gradient(120deg,transparent,#00eaff35,transparent);transform:translateX(100%);transition:.6s}.card:hover{transform:translateY(-8px);border-color:var(--cyan);box-shadow:0 0 28px #00dfff38}.card:hover:before{transform:translateX(-100%)}.ico{font-size:30px;color:var(--cyan);filter:drop-shadow(0 0 9px var(--cyan))}.card h3{margin:10px 0 4px;font-size:20px}.card p{color:var(--muted);line-height:1.9;font-size:14px;margin:0 0 15px}.more{color:var(--cyan);font-weight:900;font-size:13px}.locked{font-size:11px;color:#ffc86b;border:1px solid #ffc86b66;padding:4px 9px;border-radius:20px;display:inline-block;margin-bottom:8px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.aboutbox{padding:30px;border-radius:22px;background:linear-gradient(135deg,#101f42,#091126);border:1px solid #00dfff66;box-shadow:0 0 30px #006dff22}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.stat{text-align:center;padding:15px 5px;border-radius:14px;background:#07152b;border:1px solid #287bff55}.stat b{display:block;color:var(--cyan);font-size:25px}.stat small{color:var(--muted)}
+.cta{padding:32px;border-radius:24px;text-align:center;background:radial-gradient(circle at 50% 0,#154c86,#091126 70%);border:1px solid #00eaff77;box-shadow:0 0 35px #006dff33}.cta h2{margin:0 0 8px}.cta p{color:var(--muted)}
+footer{border-top:1px solid #00dfff33;padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.wa{position:fixed;bottom:20px;left:20px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#00c879;color:#001b13;font-size:28px;box-shadow:0 0 25px #00f5a088;animation:pulse 2.2s infinite}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.links{display:none}.hero{grid-template-columns:1fr;text-align:center;padding-top:48px}.hero p{margin:auto}.actions{justify-content:center}.visual{height:310px}.core{width:190px;height:190px;font-size:90px}.orbit{width:290px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}}
+@media(max-width:540px){.grid{grid-template-columns:1fr}.nav{height:68px}.brand{font-size:14px}.hero h1{font-size:43px}.visual{height:270px}.core{width:165px;height:165px;font-size:78px}.orbit{width:250px;height:95px}.stats{grid-template-columns:1fr 1fr 1fr}.section{padding:48px 0}}
+
+/* KAREEM TECH signature visual upgrade */
+body{background:radial-gradient(ellipse at 80% 8%,#183e7960,transparent 32%),radial-gradient(ellipse at 12% 45%,#34205a55,transparent 34%),radial-gradient(ellipse at 60% 90%,#064d6260,transparent 38%),#050713}
+body:after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.15;background-image:linear-gradient(#5ccfff18 1px,transparent 1px),linear-gradient(90deg,#5ccfff18 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 88%)}
+.top{background:#050713d9;border-bottom-color:#80caff20}
+.logo{border-radius:15px;border-color:#45eaff;box-shadow:0 0 12px #25dfff88,inset 0 0 18px #427dff66}
+.btn{border-radius:12px;background:linear-gradient(105deg,#36e8ff,#6fa7ff);box-shadow:0 0 25px #27dfff4d}
+.btn.alt{background:#ffffff08;color:#eaf7ff;border:1px solid #7b9cff55}
+.hero{min-height:660px}
+.hero h1{letter-spacing:-1.5px}
+.grad{background:linear-gradient(100deg,#fff 4%,#8df6ff 35%,#6c9aff 65%,#d6a5ff 95%);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:neonGradient 6s ease infinite}
+@keyframes neonGradient{50%{background-position:100% 50%}}
+.visual{perspective:1000px}
+.core{width:235px;height:255px;border-radius:38% 38% 27% 27%;background:linear-gradient(145deg,#163b68,#0b1832 55%,#07101f);border:1px solid #5aeaffa6;box-shadow:0 0 24px #29dfff80,inset 0 0 40px #367cff5c,12px 20px 45px #0009;font-size:120px;animation:neonFloat 5s ease-in-out infinite}
+@keyframes neonFloat{50%{transform:translateY(-13px) rotateY(7deg)}}
+.orbit{box-shadow:0 0 18px #31dfff3b,inset 0 0 18px #31dfff18}
+.orbit.two{border-color:#a76bff99}
+.card,.aboutbox{background:linear-gradient(145deg,#111d36ed,#091225ed);border-color:#6b9cff40;box-shadow:0 18px 45px #0003}
+.card:hover{border-color:#42eaff9c;box-shadow:0 18px 45px #0005,0 0 30px #19dfff20}
+.card:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 25%,#53eaff0b 50%,transparent 75%);transform:translateX(100%);transition:.7s}
+.card:hover:after{transform:translateX(-100%)}
+.heading h2{letter-spacing:-.5px}
+.cta{background:radial-gradient(ellipse at 50% 0,#164b7d88,transparent 65%),linear-gradient(145deg,#101d37,#081123);border-color:#5eeaff6b;box-shadow:0 0 55px #0a9dc51c}
+.wa{border-radius:18px}
+@media(max-width:850px){.hero{min-height:0;padding-top:55px}}
+
+
+/* Functional platform layer */
+.modal{position:fixed;inset:0;background:#020611eF;z-index:100;display:none;align-items:center;justify-content:center;padding:18px}
+.modal.open{display:flex}.modalbox{width:min(680px,100%);max-height:88vh;overflow:auto;background:linear-gradient(145deg,#13264a,#071225);border:1px solid #39ddff88;border-radius:22px;padding:24px;box-shadow:0 0 55px #00cfff35}
+.modalhead{display:flex;justify-content:space-between;align-items:center;gap:12px}.close{background:#ffffff12;color:white;border:1px solid #ffffff30;border-radius:10px;padding:8px 13px;cursor:pointer}
+.field{width:100%;padding:12px 14px;margin:7px 0 13px;border-radius:11px;border:1px solid #4e8dbb66;background:#061025;color:white;font:inherit}
+.adminbar{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}.smallbtn{border:1px solid #4eddfb66;background:#0b2544;color:#eafaff;padding:9px 13px;border-radius:10px;cursor:pointer;font:inherit}
+.itemlist{display:grid;gap:10px;margin-top:14px}.itemrow{padding:13px;border:1px solid #ffffff20;border-radius:12px;background:#07152a}
+.itemrow a{color:var(--cyan)}.notice{color:#9fb3d2;font-size:13px;line-height:1.8}.lang-switch{background:#111f3c;color:#dffaff;border:1px solid #43dfff88;border-radius:10px;padding:8px 12px;cursor:pointer}
+.intro{position:fixed;inset:0;background:radial-gradient(circle at center,#153d70,#030713 70%);z-index:200;display:grid;place-items:center;text-align:center;transition:opacity .6s,visibility .6s}.intro.hide{opacity:0;visibility:hidden}.intro h1{font-size:clamp(42px,9vw,76px);margin:18px 0}.intro p{color:#a8c5e8}.intro-content{position:relative;z-index:2;padding:25px}.intro-welcome{font-size:19px;margin:22px 0 28px}.intro-stars{position:absolute;inset:12%;color:#4deaff;opacity:.35;font-size:28px;letter-spacing:22px;animation:pulse 3s infinite;pointer-events:none}
+.searchbar{width:min(500px,100%);margin:0 auto 20px;display:block}
+@media(max-width:600px){.modalbox{padding:17px}.modalhead h2{font-size:20px}}
+
+
+.dashboard{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
+.metric{padding:17px;border-radius:16px;background:#0b1930;border:1px solid #4c9dcb44}
+.metric b{display:block;color:var(--cyan);font-size:25px}.metric small{color:var(--muted)}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.feature-tile{cursor:pointer;transition:.25s}.feature-tile:hover{transform:translateY(-5px);border-color:var(--cyan);box-shadow:0 0 25px #00dfff22}.feature-tile{padding:20px;border-radius:18px;background:linear-gradient(145deg,#122548,#081326);border:1px solid #56cfff45}
+.feature-tile h3{margin:8px 0}.feature-tile p{color:var(--muted);font-size:13px;line-height:1.8}
+.tag{display:inline-block;border:1px solid #49dcff66;border-radius:30px;padding:4px 9px;color:#a8f5ff;font-size:11px}
+@media(max-width:760px){.dashboard{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body><canvas id="starfield" style="position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55"></canvas>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">K</span><span>KAREEM <b style="color:var(--cyan)">TECH</b><small>INNOVATE • DEVELOP • GROW</small></span></a>
+<nav class="links"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#library">مكتبة البرامج</a><a href="#learning">التعلم والمختبرات</a><a href="#about">من نحن</a><a href="#contact">تواصل</a></nav>
+<div style="display:flex;gap:8px;align-items:center"><button class="lang-switch" id="langToggle">EN</button><button class="smallbtn" onclick="openAdmin()">لوحة التحكم</button><a class="btn" href="#platform">استكشف المنصة ↗</a></div>
+</div></header>
+<main id="home">
+<section class="wrap hero">
+<div class="reveal"><span class="eyebrow">✦ بوابتك إلى عالم التقنية</span><h1>ابنِ مستقبلك<br><span class="grad">الرقمي بذكاء</span></h1><p>منصة تقنية تفاعلية تجمع مسارات التعلم، التدريب العملي، التحديات، ومكتبة الأدوات في تجربة واحدة.</p><div class="actions"><a class="btn" href="#services">اكتشف المنصة ↓</a><a class="btn alt" href="#about">اعرف قصتنا</a></div></div>
+<div class="visual reveal"><div class="orbit"></div><div class="orbit two"></div><div class="core">K</div><i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i></div>
+</section>
+<section class="section" id="services"><div class="wrap"><div class="heading reveal"><span>اكتشف إمكانياتك</span><h2>كل أدواتك التقنية في مكان واحد</h2><p>ابدأ من القسم المناسب لرحلتك.</p></div><div class="grid">
+<article class="card reveal"><div class="ico">⌘</div><h3>الخدمات التقنية</h3><p>حلول وأفكار تقنية تساعدك على تحويل احتياجاتك إلى مشاريع.</p><button class="more smallbtn" onclick="openSection('servicesInfo')">استكشف الخدمات ←</button></article>
+<article class="card reveal" id="library"><div class="ico">▣</div><h3>مكتبة البرامج</h3><p>مساحة مفتوحة للزوار لاكتشاف البرامج والأدوات المفيدة.</p><button class="more smallbtn" onclick="openSection('library')">تصفح المكتبة ←</button></article>
+<article class="card reveal" id="learning"><span class="locked">🔒 دخول برمز خاص</span><div class="ico">⌨</div><h3>الدروس</h3><p>مسارات تعليمية في البرمجة والتقنية من البداية إلى مستوى متقدم.</p><button class="more smallbtn" onclick="openGate('lessons')">طلب الدخول ←</button></article>
+<article class="card reveal"><span class="locked">🔒 دخول برمز خاص</span><div class="ico">⛨</div><h3>أدوات الأمن السيبراني</h3><p>تعرف على أدوات ومفاهيم الحماية الرقمية والاستخدام المسؤول.</p><button class="more smallbtn" onclick="openGate('cyber')">طلب الدخول ←</button></article>
+<article class="card reveal"><span class="locked">🔒 دخول برمز خاص</span><div class="ico">⌬</div><h3>المختبرات العملية</h3><p>تجارب تدريبية آمنة لتطبيق ما تتعلمه واكتساب الخبرة.</p><button class="more smallbtn" onclick="openGate('labs')">طلب الدخول ←</button></article>
+<article class="card reveal"><div class="ico">🏆</div><h3>التحديات الأسبوعية</h3><p>اختبر مهاراتك وشارك في تحديات تقنية تعليمية.</p><button class="more smallbtn" onclick="openSection('challenges')">افتح التحديات ←</button></article>
+</div></div></section>
+
+<section class="section" id="platform"><div class="wrap">
+<div class="heading reveal"><span>YOUR TECH JOURNEY</span><h2>مش مجرد موقع… دي منصتك التقنية</h2><p>تجربة منظمة تساعدك تتعلم وتطبّق وتتابع تقدمك.</p></div>
+<div class="dashboard"><div class="metric"><b>01</b><small>مسارات تعليمية</small></div><div class="metric"><b>∞</b><small>فرص للتجربة</small></div><div class="metric"><b>CTF</b><small>تحديات عملية</small></div><div class="metric"><b>XP</b><small>نظام نقاط وإنجازات</small></div></div>
+<div class="feature-grid">
+<div class="feature-tile" onclick="openFeature('paths')"><span class="tag">LEARNING PATHS</span><div class="ico">⌘</div><h3>مسارات حسب مستواك</h3><p>ابدأ من الأساسيات، ثم انتقل للبرمجة أو الشبكات أو الأمن السيبراني.</p></div>
+<div class="feature-tile" onclick="openFeature('daily')"><span class="tag">DAILY MISSIONS</span><div class="ico">⚡</div><h3>مهمات يومية</h3><p>مهام قصيرة تحافظ على حماسك وتحوّل التعلم إلى عادة.</p></div>
+<div class="feature-tile" onclick="openFeature('ctf')"><span class="tag">CTF ARENA</span><div class="ico">🏁</div><h3>ساحة التحديات</h3><p>ألغاز وتحديات آمنة بمستويات صعوبة ونقاط عند إكمالها.</p></div>
+<div class="feature-tile" onclick="openFeature('skills')"><span class="tag">SKILL TREE</span><div class="ico">🌐</div><h3>خريطة المهارات</h3><p>تابع المهارات اللي أتقنتها والمرحلة التالية في رحلتك.</p></div>
+<div class="feature-tile" onclick="openFeature('badges')"><span class="tag">ACHIEVEMENTS</span><div class="ico">🏆</div><h3>إنجازات وشارات</h3><p>اجمع شارات عند إكمال المسارات والمهمات والتحديات.</p></div>
+<div class="feature-tile" onclick="openSection('library')"><span class="tag">RESOURCE HUB</span><div class="ico">▣</div><h3>مركز الموارد</h3><p>برامج ومواقع وأدوات مرتبة مع بحث وتصنيفات واضحة.</p></div>
+</div></div></section>
+
+<section class="section" id="about"><div class="wrap about"><div class="reveal"><span class="eyebrow">من نحن</span><h2 style="font-size:36px">KAREEM TECH<br><span class="grad">ابتكر • طوّر • انطلق</span></h2><p style="color:var(--muted);line-height:2">منصة تقنية تهدف إلى نشر المعرفة وتطوير المهارات في عالم البرمجة والأمن السيبراني، بأسلوب واضح وتجربة ممتعة تساعدك على التعلم والتطبيق.</p><a class="btn" href="https://wa.me/201031502043?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20KAREEM%20TECH" target="_blank" rel="noopener">تواصل معنا عبر واتساب</a></div><div class="aboutbox reveal"><h3>رحلتك تبدأ بخطوة</h3><p style="color:var(--muted);line-height:2">تعلم، جرّب، طوّر، وشارك إنجازاتك. المنصة مصممة لتكون نقطة انطلاق لمجتمع محب للتقنية.</p><div class="stats"><div class="stat"><b>01</b><small>تعلّم</small></div><div class="stat"><b>02</b><small>طبّق</small></div><div class="stat"><b>03</b><small>ابتكر</small></div></div></div></div></section>
+<section class="section" id="contact"><div class="wrap"><div class="cta reveal"><span class="eyebrow">خلينا نبدأ</span><h2>ابدأ مهمتك التقنية التالية</h2><p>اختر مسارك، نفّذ تحدياً، ووسّع مهاراتك خطوة بخطوة.</p><a class="btn" href="#platform">استكشف المسارات ↗</a><p style="font-size:12px;margin-bottom:0">KAREEM TECH — تعلّم • جرّب • طوّر</p></div></div></section>
+</main>
+
+<div class="intro" id="intro"><div class="intro-content"><div class="logo" style="margin:auto">K</div><span class="eyebrow">مرحباً بك في عالم KAREEM TECH</span><h1 class="grad">KAREEM TECH</h1><p>INNOVATE • DEVELOP • GROW</p><p class="intro-welcome">رحلتك التقنية تبدأ من هنا</p><button class="btn" onclick="closeIntro()">ابدأ رحلتك التقنية ↗</button></div><div class="intro-stars">✦　·　✧　·　✦</div></div>
+<div class="modal" id="appModal" onclick="if(event.target===this)closeModal()"><div class="modalbox"><div class="modalhead"><h2 id="modalTitle">KAREEM TECH</h2><button class="close" onclick="closeModal()">إغلاق ✕</button></div><div id="modalBody"></div></div></div>
+
+<footer><div class="wrap foot"><span>© 2026 KAREEM TECH — جميع الحقوق محفوظة</span><span>INNOVATE • DEVELOP • GROW</span></div></footer>
+<a class="wa" href="https://wa.me/201031502043?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20KAREEM%20TECH" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">✆</a>
+
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const sky=document.getElementById('starfield'),g=sky.getContext('2d');let dots=[];
+function fitSky(){sky.width=innerWidth;sky.height=innerHeight;dots=Array.from({length:Math.min(100,Math.floor(innerWidth*innerHeight/12000))},()=>({x:Math.random()*sky.width,y:Math.random()*sky.height,r:Math.random()*1.3+.3,s:Math.random()*.2+.04}))}
+function stars(){g.clearRect(0,0,sky.width,sky.height);for(const d of dots){d.y-=d.s;if(d.y<0){d.y=sky.height;d.x=Math.random()*sky.width}g.beginPath();g.arc(d.x,d.y,d.r,0,Math.PI*2);g.fillStyle='rgba(126,226,255,.7)';g.shadowBlur=8;g.shadowColor='#36e8ff';g.fill()}requestAnimationFrame(stars)}
+addEventListener('resize',fitSky);fitSky();stars();
+
+const $=id=>document.getElementById(id), STORE='kareemTechDataV1';
+let data;
+try{data=JSON.parse(localStorage.getItem(STORE))||{programs:[],links:[],news:[],challenges:[],accessCodes:{lessons:'482619',cyber:'694831',labs:'705942'},content:{lessons:[],cyber:[],labs:[]},adminCode:'731604'}}catch(e){data={programs:[],links:[],news:[],challenges:[],accessCodes:{lessons:'482619',cyber:'694831',labs:'705942'},content:{lessons:[],cyber:[],labs:[]},adminCode:'731604'}}
+if(!data.accessCodes)data.accessCodes={lessons:data.accessCode||'482619',cyber:'694831',labs:'705942'};
+if(!data.content)data.content={lessons:[],cyber:[],labs:[]};
+for(const k of ['lessons','cyber','labs'])if(!Array.isArray(data.content[k]))data.content[k]=[];
+function save(){localStorage.setItem(STORE,JSON.stringify(data))}
+function normalizeDigits(value){
+ return String(value||'').replace(/[٠-٩۰-۹]/g,ch=>{
+  const arabic='٠١٢٣٤٥٦٧٨٩',persian='۰۱۲۳۴۵۶۷۸۹';
+  const n=arabic.indexOf(ch);
+  return String(n>=0?n:persian.indexOf(ch));
+ }).replace(/[^0-9]/g,'').slice(0,6);
+}
+function openModal(title,body){$('modalTitle').textContent=title;$('modalBody').innerHTML=body;$('appModal').classList.add('open')}
+function closeModal(){$('appModal').classList.remove('open')}
+addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()})
+function closeIntro(){$('intro').classList.add('hide')}
+// شاشة الترحيب تظهر في كل زيارة وتظل ثابتة حتى يضغط الزائر زر البدء.
+function openSection(which){
+ if(which==='library'){renderLibrary();return}
+ if(which==='challenges'){renderChallenges();return}
+ if(which==='servicesInfo'){openModal('الخدمات التقنية',`<p>نقدم تصميم المواقع والواجهات، تطوير صفحات الويب، وأفكار البرامج والمشاريع الرقمية.</p><a class="btn" href="https://wa.me/201031502043" target="_blank">اطلب خدمتك عبر واتساب</a>`);return}
+}
+function renderLibrary(){
+ const rows=[...data.programs.map((x,i)=>({ ...x,kind:'برنامج',idx:i})),...data.links.map((x,i)=>({...x,kind:'موقع',idx:i}))];
+ openModal('مكتبة البرامج والمواقع',`<input class="field searchbar" id="libSearch" placeholder="ابحث عن برنامج أو موقع..." oninput="filterLibrary()"><div id="libRows" class="itemlist"></div><p class="notice">المكتبة مفتوحة للزوار. المحتوى الذي تضيفه من لوحة التحكم يظهر هنا على هذا المتصفح.</p>`);
+ window.filterLibrary=()=>{const q=$('libSearch').value.toLowerCase();$('libRows').innerHTML=rows.filter(x=>(x.name+' '+(x.desc||'')).toLowerCase().includes(q)).map(x=>`<div class="itemrow"><b>${esc(x.name)}</b> <small>— ${x.kind}</small><p>${esc(x.desc||'')}</p>${x.url?`<a href="${safeUrl(x.url)}" target="_blank" rel="noopener">فتح الرابط ↗</a>`:''}${x.fileId?` <button class="smallbtn" onclick="downloadAttachment('${x.fileId}','${esc(x.fileName||'download')}')">تحميل الملف: ${esc(x.fileName||'مرفق')} ↓</button>`:''}</div>`).join('')||'<p>لسه مفيش عناصر. تابعنا قريباً.</p>'};
+ filterLibrary();
+}
+function renderChallenges(){openModal('تحديات الأسبوع',`<div class="itemlist">${data.challenges.map(x=>`<div class="itemrow"><b>${esc(x.name)}</b><p>${esc(x.desc||'')}</p></div>`).join('')||'<p>التحديات الأسبوعية هتظهر هنا لما تضيفها من لوحة التحكم.</p>'}</div>`)}
+function openGate(section='lessons'){window.currentGate=section;const names={lessons:'الدروس',cyber:'أدوات الأمن السيبراني',labs:'المختبرات العلمية'};openModal('دخول '+names[section],`<p>اكتب رمز الدخول الخاص بهذا القسم.</p><input class="field" id="gateCode" type="password" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" oninput="this.value=normalizeDigits(this.value)" onkeydown="if(event.key==='Enter')checkGate()"><button class="btn" onclick="checkGate()">تحقق من الرمز</button><p id="gateMsg" class="notice"></p>`)}
+
+function checkGate(){
+ const now=Date.now(),lock=Number(localStorage.getItem('ktGateLock')||0);
+ if(now<lock){$('gateMsg').textContent='حاول مرة أخرى بعد قليل.';return}
+ const code=normalizeDigits($('gateCode').value);
+ $('gateCode').value=code;
+ if(!/^\d{6}$/.test(code)){$('gateMsg').textContent='أدخل رمزاً مكوّناً من 6 أرقام.';return}
+ if(code===(data.accessCodes||{lessons:data.accessCode})[window.currentGate||'lessons']){
+  localStorage.removeItem('ktGateFails');localStorage.removeItem('ktGateLock');
+  $('gateMsg').textContent='✓ الرمز صحيح. جاري فتح المساحة التعليمية...';
+  setTimeout(()=>openPrivateContent(window.currentGate||'lessons'),450);
+ }else{
+  const fails=Number(localStorage.getItem('ktGateFails')||0)+1;
+  localStorage.setItem('ktGateFails',String(fails));$('gateMsg').textContent='رمز غير صحيح';
+  if(fails>=5){localStorage.setItem('ktGateLock',String(Date.now()+5*60*1000));localStorage.setItem('ktGateFails','0');$('gateMsg').textContent='رمز غير صحيح. حاول بعد 5 دقائق.'}
+ }
+}
+
+function openAdmin(){openModal('لوحة تحكم KAREEM TECH',`<p>لوحة إدارة سريعة لإضافة البرامج والمواقع والأخبار والتحديات.</p><input class="field" id="adminPin" type="password" inputmode="numeric" autocomplete="current-password" maxlength="6" placeholder="••••••" oninput="this.value=normalizeDigits(this.value)" onkeydown="if(event.key==='Enter')adminLogin()"><button class="btn" onclick="adminLogin()">دخول لوحة التحكم</button><p class="notice">لوحة الإدارة خاصة بصاحب الموقع. غيّر الرمز قبل النشر.</p>`)}
+
+function adminLogin(){
+ const lock=Number(localStorage.getItem('ktAdminLock')||0);
+ if(Date.now()<lock){alert('محاولات كثيرة. حاول بعد قليل.');return}
+ const code=normalizeDigits($('adminPin').value);
+ $('adminPin').value=code;
+ if(!/^\d{6}$/.test(code)){alert('أدخل رمزاً مكوّناً من 6 أرقام');return}
+ if(code!==data.adminCode){
+  let fails=Number(localStorage.getItem('ktAdminFails')||0)+1;
+  localStorage.setItem('ktAdminFails',String(fails));
+  if(fails>=5){localStorage.setItem('ktAdminLock',String(Date.now()+10*60*1000));localStorage.setItem('ktAdminFails','0')}
+  alert('رمز غير صحيح');return
+ }
+ localStorage.removeItem('ktAdminFails');localStorage.removeItem('ktAdminLock');adminPanel()
+}
+
+function adminPanel(){openModal('إدارة الموقع',`
+<div class="adminbar"><button class="smallbtn" onclick="adminForm('programs','إضافة برنامج')">+ برنامج</button><button class="smallbtn" onclick="adminForm('links','إضافة موقع')">+ موقع</button><button class="smallbtn" onclick="adminForm('news','إضافة خبر أو منشور')">+ منشور</button><button class="smallbtn" onclick="adminForm('challenges','إضافة تحدي')">+ تحدي</button><button class="smallbtn" onclick="adminForm('lessons','إضافة درس')">+ درس</button><button class="smallbtn" onclick="adminForm('cyber','إضافة محتوى أمني')">+ أداة أمن</button><button class="smallbtn" onclick="adminForm('labs','إضافة تجربة مختبر')">+ تجربة</button></div>
+<div class="itemrow"><h3>إعدادات الدخول</h3><label>رمز الدروس</label><input class="field" id="codeLessons" inputmode="numeric" maxlength="6" value="${esc((data.accessCodes||{}).lessons||'482619')}"><label>رمز أدوات الأمن السيبراني</label><input class="field" id="codeCyber" inputmode="numeric" maxlength="6" value="${esc((data.accessCodes||{}).cyber||'694831')}"><label>رمز المختبرات</label><input class="field" id="codeLabs" inputmode="numeric" maxlength="6" value="${esc((data.accessCodes||{}).labs||'705942')}"><label>رمز لوحة التحكم</label><input class="field" id="newAdmin" value="${esc(data.adminCode)}"><button class="btn" onclick="saveCodes()">حفظ الرموز</button></div>
+<div class="itemrow"><h3>محتوى الأقسام المنشور</h3><p>الدروس: ${(data.content.lessons||[]).length} — الأمن السيبراني: ${(data.content.cyber||[]).length} — المختبرات: ${(data.content.labs||[]).length}</p></div><div class="itemrow"><h3>عناصر الموقع الحالية</h3><div class="itemlist">${['programs','links','news','challenges'].map(k=>data[k].map((x,i)=>`<div class="itemrow">${esc(x.name)} <button class="smallbtn" onclick="deleteItem('${k}',${i})">حذف</button></div>`).join('')).join('')||'لا توجد عناصر مضافة بعد.'}</div></div>
+<p class="notice">تنبيه تقني: هذه النسخة تحفظ البيانات على هذا المتصفح. حماية الأكواد الحقيقية تحتاج خادماً وقاعدة بيانات؛ لا تضع أكواداً سرية حساسة في ملف HTML منشور.</p>`)}
+function adminForm(kind,title){
+ const isProgram=kind==='programs';
+ const isMedia=['news','challenges','lessons','cyber','labs'].includes(kind);
+ const accept=isProgram?'.apk,.aab,.exe,.msi,.dmg,.deb,.rpm,.zip,.7z,.rar,.pdf,.doc,.docx,.ppt,.pptx,.txt,.html,.js,.py,.jar,.iso,application/octet-stream':isMedia?'image/*,video/*':'*/*';
+ const label=isProgram?'اختيار ملف البرنامج من الجهاز':isMedia?'إرفاق صورة أو فيديو (اختياري)':'إرفاق ملف من الجهاز (اختياري)';
+ openModal(title,`<label>العنوان / اسم البرنامج</label><input class="field" id="itemName" placeholder="اكتب الاسم"><label>التفاصيل / الوصف</label><textarea class="field" id="itemDesc" rows="4" placeholder="اكتب وصف البرنامج أو المحتوى وفائدته"></textarea><label>رابط اختياري (موقع أو فيديو)</label><input class="field" id="itemUrl" placeholder="https://..."><label>${label}</label><input class="field" id="itemFile" type="file" accept="${accept}"><p id="selectedFile" class="notice">لم يتم اختيار ملف بعد.</p><button class="btn" onclick="addItem('${kind}')">نشر / حفظ</button><p class="notice">اختيار الملف يفتح مدير الملفات في جهازك. المرفقات تحفظ محلياً على هذا الجهاز في هذه النسخة؛ النشر للزوار عبر الإنترنت يحتاج السيرفر.</p>`);
+ const picker=$('itemFile');picker.onchange=()=>{$('selectedFile').textContent=picker.files[0]?`الملف المختار: ${picker.files[0].name} (${(picker.files[0].size/1024/1024).toFixed(2)} MB)`:'لم يتم اختيار ملف بعد.'};
+}
+function openAttachmentDB(){
+ return new Promise((resolve,reject)=>{
+  const req=indexedDB.open('KareemTechFiles',1);
+  req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('files'))req.result.createObjectStore('files')};
+  req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
+ });
+}
+async function storeAttachment(file){
+ const db=await openAttachmentDB(),id='file_'+Date.now()+'_'+Math.random().toString(36).slice(2);
+ await new Promise((resolve,reject)=>{const tx=db.transaction('files','readwrite');tx.objectStore('files').put(file,id);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)});
+ db.close();return id;
+}
+async function downloadAttachment(id,name){
+ try{
+  const db=await openAttachmentDB();
+  const blob=await new Promise((resolve,reject)=>{const req=db.transaction('files','readonly').objectStore('files').get(id);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});
+  db.close();if(!blob){alert('الملف غير موجود على هذا الجهاز.');return}
+  const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name||'download';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+ }catch(e){alert('تعذر فتح الملف على هذا الجهاز.')}
+}
+async function addItem(kind){
+ const name=$('itemName').value.trim();if(!name){alert('اكتب العنوان أولاً');return}
+ const file=$('itemFile')?.files?.[0];
+ try{
+  const fileId=file?await storeAttachment(file):'';
+  const item={name,desc:$('itemDesc').value.trim(),url:$('itemUrl').value.trim(),fileId,fileName:file?.name||'',fileType:file?.type||'',fileSize:file?.size||0};
+  if(['lessons','cyber','labs'].includes(kind)){data.content[kind].push(item)}else{data[kind].push(item)}
+  save();adminPanel();
+ }catch(e){alert('تعذر حفظ الملف في مساحة المتصفح. جرّب ملفاً أصغر أو انتظر ربط السيرفر.')}
+}
+function deleteContent(kind,i){data.content[kind].splice(i,1);save();adminPanel()}
+function deleteItem(kind,i){data[kind].splice(i,1);save();adminPanel()}
+
+function saveCodes(){
+ const vals={lessons:$('codeLessons').value.trim(),cyber:$('codeCyber').value.trim(),labs:$('codeLabs').value.trim()},b=$('newAdmin').value.trim();
+ if(Object.values(vals).some(v=>!/^\d{6}$/.test(v))){alert('كل رمز قسم لازم يكون 6 أرقام');return}
+ if(!/^\d{6}$/.test(b)){alert('رمز لوحة التحكم لازم يكون 6 أرقام');return}
+ data.accessCodes=vals;data.adminCode=b;save();alert('تم حفظ الرموز');adminPanel()
+}
+
+function openPrivateContent(section){
+ const titles={lessons:'الدروس',cyber:'أدوات الأمن السيبراني',labs:'المختبرات العلمية'};
+ const descriptions={lessons:'الدروس والمحتوى التعليمي الذي تنشره إدارة KAREEM TECH.',cyber:'أدوات ومفاهيم الحماية الرقمية والاستخدام المسؤول.',labs:'محاكاة وتجارب تعليمية آمنة لا تتصل بأهداف أو أنظمة حقيقية.'};
+ const items=data.content[section]||[];
+ openModal(titles[section],`<div class="itemrow"><h3>${titles[section]}</h3><p>${descriptions[section]}</p><p class="notice">تم التحقق من رمز هذا القسم.</p></div>
+ <input class="field searchbar" id="privateSearch" type="search" placeholder="ابحث داخل ${titles[section]}..." oninput="filterPrivateContent()">
+ <div class="itemlist" id="privateRows"></div>`);
+ window.filterPrivateContent=()=>{
+  const q=($('privateSearch').value||'').trim().toLocaleLowerCase();
+  const found=items.filter(x=>(String(x.name||'')+' '+String(x.desc||'')).toLocaleLowerCase().includes(q));
+  $('privateRows').innerHTML=found.map(x=>`<div class="itemrow">${x.image?`<img src="${x.image}" alt="" style="max-width:100%;max-height:220px;border-radius:12px">`:''}<h3>${esc(x.name)}</h3><p>${esc(x.desc||'')}</p>${x.url?`<a class="more" href="${safeUrl(x.url)}" target="_blank" rel="noopener">فتح الرابط ↗</a>`:''}${x.fileId?`<button class="smallbtn" onclick="downloadAttachment('${x.fileId}','${esc(x.fileName||'download')}')">تحميل المرفق: ${esc(x.fileName||'ملف')} ↓</button>`:''}</div>`).join('')||`<div class="itemrow"><h3>قريباً ✦</h3><p>${q?'مفيش نتائج مطابقة لبحثك حالياً.':'المحتوى بيتجهز حالياً، تابعنا قريباً.'}</p></div>`;
+ };
+ filterPrivateContent();
+}
+function getProgress(){try{return JSON.parse(localStorage.getItem('ktProgress')||'{"xp":0,"done":[]}')}catch(e){return {xp:0,done:[]}}}
+function setProgress(p){localStorage.setItem('ktProgress',JSON.stringify(p))}
+function openFeature(key){const p=getProgress();const configs={paths:['مسارات التعلم','ابدأ بأساسيات الحاسوب ثم البرمجة، الشبكات، وأساسيات الأمن السيبراني.'],daily:['المهمة اليومية','مهمة اليوم: تعرّف على مفهوم المصادقة متعددة العوامل واكتب فائدتين لها.'],ctf:['ساحة التحديات','تحدٍ آمن: ما ناتج تحويل العدد الثنائي 1010 إلى عشري؟'],skills:['خريطة المهارات','أساسيات الحاسوب ← البرمجة ← الشبكات ← الأمن السيبراني.'],badges:['الإنجازات والشارات','نقاطك الحالية: '+p.xp+' XP. أكمل المهام لتحصل على شاراتك.']};const [title,desc]=configs[key];let extra='';if(key==='daily')extra='<button class="btn" onclick="completeMission()">أنهيت المهمة +20 XP</button>';if(key==='ctf')extra='<input class="field" id="ctfAnswer" placeholder="اكتب الإجابة"><button class="btn" onclick="checkCTF()">تحقق من الإجابة</button><p id="ctfMsg" class="notice"></p>';openModal(title,`<p>${desc}</p>${extra}<p class="notice">إجمالي نقاطك: ${p.xp} XP</p>`)}
+function completeMission(){const p=getProgress();if(!p.done.includes('daily-'+new Date().toDateString())){p.done.push('daily-'+new Date().toDateString());p.xp+=20;setProgress(p)}openFeature('badges')}
+function checkCTF(){if(($('ctfAnswer').value||'').trim()==='10'){const p=getProgress();if(!p.done.includes('ctf-1010')){p.done.push('ctf-1010');p.xp+=30;setProgress(p)}$('ctfMsg').textContent='إجابة صحيحة! حصلت على 30 XP.'}else $('ctfMsg').textContent='جرّب مرة أخرى.'}
+
+
+function safeUrl(u){try{const x=new URL(u);return ['http:','https:'].includes(x.protocol)?x.href:'#'}catch(e){return '#'}}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('langToggle').addEventListener('click',()=>{const en=document.documentElement.lang==='ar';document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';$('langToggle').textContent=en?'عربي':'EN';document.querySelector('.hero h1').innerHTML=en?'Build your future<br><span class="grad">with intelligence</span>':'ابنِ مستقبلك<br><span class="grad">الرقمي بذكاء</span>';document.querySelector('.hero p').textContent=en?'Learn programming, explore cybersecurity, and develop your ideas in one place.':'منصة تقنية تفاعلية تجمع مسارات التعلم، التدريب العملي، التحديات، ومكتبة الأدوات في تجربة واحدة.'});
+</script>
+</body></html>
